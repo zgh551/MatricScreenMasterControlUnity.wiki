@@ -1,0 +1,1 @@
+- [Serial NOR Flash](https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/?__locale=zh&selected=32Mb#Density)
